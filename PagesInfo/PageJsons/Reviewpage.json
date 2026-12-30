@@ -1,0 +1,5 @@
+{
+    "XFrameText" : "//span[text()='Personal']",
+    "XREVIEWFRAME" : "iframe#rightMenu",
+    "XBACK" : "input.backbutton"
+}

@@ -1,0 +1,8 @@
+{
+    "EmpLogo" : "//img[@height='180']",
+    "CompanyLogo" : "//img[@height='67']",
+    "HomeText" : "//font[@face='tahoma']",
+    "XUN" : "//input[@type='text']",
+    "XPWD" : "//input[@type='password']",
+    "XSUB" : "//input[@type='Submit']"
+}

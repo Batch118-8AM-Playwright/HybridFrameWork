@@ -1,0 +1,11 @@
+{
+    "XADDEMPLogo" : "div#rightHeaderImage",
+    "XADDEMPFRAME" : "iframe#rightMenu",
+    "XID" : "//input[@name='txtEmployeeId']",
+    "XFIRST" : "//input[@name='txtEmpFirstName']",
+    "XLAST" : "//input[@name='txtEmpLastName']",
+    "XMID" : "//input[@name='txtEmpMiddleName']",
+    "XNICK" : "//input[@name='txtEmpNickName']",
+    "XPHOTO" : "//input[@name='photofile']",
+    "XSAVE" : "input#btnEdit"
+}

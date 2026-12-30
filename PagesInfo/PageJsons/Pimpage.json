@@ -1,0 +1,6 @@
+{
+    "XPIMLogo" : "div#companyLogoHeader",
+    "XPIMText" : "//li[text()='Welcome selenium']",
+    "XPIM" : "li#pim",
+    "XADD" : "//span[text()='Add Employee']"
+}
